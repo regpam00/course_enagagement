@@ -7,7 +7,7 @@ A modular, console-based C++ analytics application that tracks weekly study habi
 * 🎯 Adaptive Academic Tier Profiles: Evaluates daily engagement scores against customized benchmarks across 8 academic levels (Elementary, Middle, High School, Undergraduate, Graduate, Professional, Certificate, and Non-Degree).
 * 🧮 Active vs. Passive Learning Formula: Computes a daily engagement score comparing hands-on application against passive study:
   
-		$$\text{Engagement Score} = (\text{Practice} + \text{Project}) - (\text{Lecture} + \text{Reading})$$
+		Engagement Score = (Practice + Project) - (Lecture + Reading)
 
 * ⏱️ Flexible Time Logging & Unit Conversion: Accepts daily logs in either minutes or hours, automatically converting hourly entries into standardized minute totals.
 * 📈 Dual Reporting Views:
