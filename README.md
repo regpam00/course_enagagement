@@ -42,21 +42,21 @@ Prerequisites
 
 Compilation & Execution
 
-1. Clone the repository
-   bash
-   git clone https://github.com/regpam00/course-engagement-dashboard.git
-   cd course-engagement-dashboard
+1. Clone the repository<br/>
+   	bash<br/>
+	git clone https://github.com/regpam00/course-engagement-dashboard.git<br/>
+	cd course-engagement-dashboard
 
 
-2. Compile the source file
-	bash
+2. Compile the source file<br/>
+	bash<br/>
 	g++ course_engagement_system.cpp -o course_engagement_system
 
-3. Run the program
-	• Windows (PowerShell / CMD): PowerShell
+3. Run the program<br/>
+	• Windows (PowerShell / CMD): PowerShell<br/>
 	.\course_engagement_system.exe
 
-	• macOS / Linux: bash
+	• macOS / Linux: bash<br/>
 	./course_engagement_system
 
 
